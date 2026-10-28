@@ -10,7 +10,7 @@ services:
     command: ["--", "-dbHost=postgres"]
   postgres:
     container_name: vetlab_postgres
-    image: "postgres:12"
+    image: "postgres:18"
     environment:
       POSTGRES_USER: "postgres"
       POSTGRES_PASSWORD: "password"
